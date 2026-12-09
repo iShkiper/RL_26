@@ -7,6 +7,8 @@
 - Contest  - Файлы принимаются до 26 ноября.
 - Contest2 - Файлы принимаются до 16 декабря.
 - Contest3 - Файлы принимаются до 16 декабря.
+- Contest4 - Файлы принимаются до 16 декабря.
+- Contest5 - Файлы принимаются до 16 декабря.
 
 В файле 
 https://github.com/iShkiper/RL_26/blob/main/Ko%D0%B4/RL_tasks_on.ipynb
